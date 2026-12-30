@@ -1,0 +1,435 @@
+/* =========================================
+   5. DASHBOARD LAYOUT
+========================================= */
+
+.app-shell {
+    display: flex;
+    min-height: calc(100vh - 108px);
+}
+
+.sidebar {
+    width: 255px;
+    flex: 0 0 255px;
+    border-right: 1px solid var(--line);
+    background: var(--sidebar);
+}
+
+.sidebar a {
+    display: block;
+    padding: 13px 24px;
+    border-bottom: 1px solid #e3e7eb;
+    color: #1f2933;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #dff7fb;
+    color: #152c33;
+    font-weight: 700;
+}
+
+.content {
+    min-width: 0;
+    flex: 1;
+    padding: 22px;
+}
+
+.page-title {
+    margin-bottom: 18px;
+    color: var(--navy);
+    font-size: 22px;
+}
+
+
+/* =========================================
+   6. PANELS AND DETAILS
+========================================= */
+
+.panel {
+    overflow: hidden;
+    margin-bottom: 18px;
+    border: 1px solid #dce3e8;
+    border-radius: 6px;
+    background: var(--white);
+    box-shadow: 0 2px 6px #182c3a0c;
+}
+
+.panel-title {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--line);
+    background: #f4f6f7;
+    font-weight: 700;
+}
+
+.panel-body {
+    padding: 17px;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(130px, 1fr));
+    gap: 20px 24px;
+    padding: 18px;
+}
+
+.detail-label {
+    margin-bottom: 3px;
+    color: #647589;
+    font-size: 13px;
+}
+
+.detail-value {
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   7. DASHBOARD STATISTICS
+========================================= */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(130px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    padding: 17px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: var(--white);
+}
+
+.stat-card .label {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.stat-card .number {
+    margin-top: 5px;
+    color: var(--navy);
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+
+/* =========================================
+   8. APPLICATION FORMS
+========================================= */
+
+.app-form {
+    max-width: 720px;
+}
+
+.app-form .form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+
+/* =========================================
+   9. TABLES
+========================================= */
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px 13px;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+    text-align: left;
+}
+
+th {
+    background: var(--navy2);
+    color: var(--white);
+    font-weight: 700;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8fafb;
+}
+
+
+/* =========================================
+   10. STATUS BADGES AND ACTIONS
+========================================= */
+
+.badge {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 14px;
+    background: #e2f5e9;
+    color: #22653b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.badge.pending {
+    background: #fff1d6;
+    color: #805b11;
+}
+
+.row-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.secondary {
+    background: #e8eef2;
+    color: var(--text);
+}
+
+.secondary:hover {
+    background: #d9e2e8;
+}
+
+.empty-state {
+    padding: 24px;
+    color: var(--muted);
+    text-align: center;
+}
+
+.page-footer {
+    padding: 16px;
+    color: #6a7885;
+    font-size: 12px;
+    text-align: center;
+}
+
+
+/* =========================================
+   11. REVENUE ANALYTICS
+========================================= */
+
+.revenue-section {
+    margin-bottom: 28px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    margin-bottom: 5px;
+    color: var(--navy);
+    font-size: 21px;
+}
+
+.section-heading p {
+    font-size: 13px;
+}
+
+.section-heading .button {
+    border: none;
+    cursor: pointer;
+}
+
+.section-heading .button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   12. REVENUE STATISTICS
+========================================= */
+
+.revenue-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.revenue-card {
+    position: relative;
+    padding: 20px;
+    border: 1px solid #dce3e8;
+    border-radius: 9px;
+    background: var(--white);
+    box-shadow: 0 3px 10px #182c3a0b;
+}
+
+.revenue-card .label {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.revenue-icon {
+    display: flex;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: #e0f5f6;
+    color: #087f8c;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.revenue-number {
+    margin-top: 8px;
+    color: var(--navy);
+    font-size: 25px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.revenue-card p {
+    margin-top: 7px;
+    font-size: 12px;
+}
+
+
+/* =========================================
+   13. REVENUE CHARTS
+========================================= */
+
+.revenue-charts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.chart-panel {
+    min-width: 0;
+}
+
+.chart-panel .panel-body {
+    min-width: 0;
+    padding: 15px;
+}
+
+.chart-panel canvas {
+    display: block;
+    width: 100%;
+    height: 280px;
+}
+
+.analytics-status {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   14. RECENT ACTIVITY
+========================================= */
+
+#recentActivity p {
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   15. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .revenue-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .revenue-charts {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .app-shell {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex: none;
+        border-right: none;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 10px 12px;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 13px;
+    }
+
+    .stat-card .number {
+        font-size: 22px;
+    }
+
+    .revenue-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .revenue-number {
+        font-size: 23px;
+    }
+
+    .chart-panel canvas {
+        height: 250px;
+    }
+
+}

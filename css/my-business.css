@@ -1,0 +1,390 @@
+/* =========================================
+   ShopMate - My Business Dashboard
+   File: css/dashboard.css
+   ========================================= */
+
+/* General Page Styling */
+body {
+    margin: 0;
+    background: #edf6fc;
+    color: #263f4b;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================================
+   Header / Brandbar
+   ========================================= */
+
+.brandbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    background: #ffffff;
+    border-bottom: 1px solid #e1edf4;
+    box-shadow: 0 3px 12px rgba(32, 84, 93, 0.06);
+}
+
+.brand {
+    color: #20545d;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.brand small {
+    display: block;
+    margin-top: 5px;
+    color: #788995;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.user-chip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #405966;
+    font-size: 14px;
+}
+
+.avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #20545d;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+/* =========================================
+   Sub Header
+   ========================================= */
+
+.subbar {
+    padding: 12px 5%;
+    background: #20545d;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+/* =========================================
+   Main Application Layout
+   ========================================= */
+
+.app-shell {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    max-width: 1450px;
+    margin: 30px auto;
+    padding: 0 25px;
+}
+
+/* =========================================
+   Sidebar Navigation
+   ========================================= */
+
+.sidebar {
+    flex: 0 0 235px;
+    padding: 18px 12px;
+    background: #ffffff;
+    border: 1px solid #e1edf4;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(32, 84, 93, 0.05);
+}
+
+.sidebar a {
+    display: block;
+    margin-bottom: 6px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    color: #526976;
+    font-size: 14px;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sidebar a:hover {
+    background: #e8f4ff;
+    color: #20545d;
+}
+
+.sidebar a.active {
+    background: #20545d;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* =========================================
+   Main Content
+   ========================================= */
+
+.content {
+    flex: 1;
+    min-width: 0;
+}
+
+.page-title {
+    margin: 0 0 22px;
+    color: #20545d;
+    font-size: 29px;
+    font-weight: 700;
+}
+
+/* =========================================
+   Business Information Panel
+   ========================================= */
+
+.panel {
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #e1edf4;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(32, 84, 93, 0.06);
+}
+
+.panel-title {
+    padding: 19px 24px;
+    background: #ffffff;
+    border-bottom: 1px solid #e1edf4;
+    color: #20545d;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.panel-body {
+    padding: 25px;
+}
+
+/* =========================================
+   Form Layout
+   ========================================= */
+
+.app-form {
+    width: 100%;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    color: #344f5c;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Input, Select and Textarea */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #d6e5ed;
+    border-radius: 8px;
+    outline: none;
+    background: #ffffff;
+    color: #263f4b;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input,
+.form-group select {
+    min-height: 44px;
+}
+
+.form-group textarea {
+    min-height: 85px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #98a9b4;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #429bad;
+    box-shadow: 0 0 0 3px rgba(66, 155, 173, 0.13);
+}
+
+/* =========================================
+   Submit Button
+   ========================================= */
+
+.app-form button[type="submit"] {
+    display: inline-block;
+    min-height: 46px;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #20545d;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.app-form button[type="submit"]:hover {
+    background: #286b76;
+    transform: translateY(-1px);
+}
+
+.app-form button[type="submit"]:focus-visible {
+    outline: 3px solid rgba(66, 155, 173, 0.4);
+    outline-offset: 3px;
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+
+.page-footer {
+    margin-top: 35px;
+    padding: 20px;
+    border-top: 1px solid #e1edf4;
+    background: #ffffff;
+    color: #788995;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* =========================================
+   Responsive Design - Tablets
+   ========================================= */
+
+@media (max-width: 900px) {
+    .app-shell {
+        gap: 18px;
+        padding: 0 18px;
+    }
+
+    .sidebar {
+        flex-basis: 200px;
+    }
+
+    .panel-body {
+        padding: 20px;
+    }
+}
+
+/* =========================================
+   Responsive Design - Mobile
+   ========================================= */
+
+@media (max-width: 650px) {
+    .brandbar {
+        padding: 16px 5%;
+    }
+
+    .brand {
+        font-size: 22px;
+    }
+
+    .user-chip {
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .avatar {
+        width: 34px;
+        height: 34px;
+    }
+
+    .app-shell {
+        flex-direction: column;
+        margin: 20px auto;
+        padding: 0 14px;
+    }
+
+    .sidebar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .sidebar a {
+        margin-bottom: 0;
+        padding: 11px 9px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    .page-title {
+        font-size: 25px;
+    }
+
+    .panel-title {
+        padding: 17px;
+        font-size: 17px;
+    }
+
+    .panel-body {
+        padding: 17px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .app-form button[type="submit"] {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   Small Mobile Screens
+   ========================================= */
+
+@media (max-width: 380px) {
+    .brandbar {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .brand {
+        font-size: 19px;
+    }
+
+    .brand small {
+        font-size: 10px;
+    }
+
+    .user-chip {
+        font-size: 11px;
+    }
+
+    .sidebar {
+        grid-template-columns: 1fr;
+    }
+}

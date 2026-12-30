@@ -1,0 +1,137 @@
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --navy: #20545d;
+    --navy2: #286b76;
+    --teal: #429bad;
+    --pale: #e8f1ff;
+    --sidebar: #f7f9fb;
+    --line: #dfe5e9;
+    --text: #263746;
+    --muted: #667788;
+    --white: #ffffff;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7f9;
+    color: var(--text);
+    line-height: 1.5;
+}
+
+a {
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button,
+.button {
+    display: inline-block;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background: var(--teal);
+    color: var(--white);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover,
+.button:hover {
+    background: #347f90;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cfd8df;
+    border-radius: 5px;
+    background: var(--white);
+    color: var(--text);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #405568;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   2. BRAND HEADER
+========================================= */
+
+.brandbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    min-height: 64px;
+    padding: 12px 25px;
+    background: var(--navy);
+    color: var(--white);
+}
+
+.brand {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    text-decoration: none;
+}
+
+.brand small {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+}
+
+.user-chip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.avatar {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--teal);
+    font-weight: 700;
+}
+
+.subbar {
+    padding: 10px 25px;
+    background: var(--navy2);
+    color: var(--white);
+    font-size: 19px;
+}
